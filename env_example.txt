@@ -1,0 +1,21 @@
+# Azure Storage Configuration
+AZURE_CONNECTION_STRING=DefaultEndpointsProtocol=https;AccountName=your_storage_account;AccountKey=your_key;EndpointSuffix=core.windows.net
+
+# Container Configuration  
+CONTAINER_NAME=original-raw
+
+# SharePoint Online Configuration (Optional - for automated file discovery)
+SHAREPOINT_USERNAME=your_username@company.com
+SHAREPOINT_PASSWORD=your_password
+SHAREPOINT_URL=https://yourcompany.sharepoint.com
+SHAREPOINT_SITE=https://yourcompany.sharepoint.com/sites/YourSite
+SHAREPOINT_SITE_NAME=YourSite
+SHAREPOINT_DOC=Shared Documents
+
+# Processing Configuration
+TARGET_PATH_ACTIVE=Active_LSTs
+TARGET_PATH_CLOSED=Closed_LSTs
+
+# Optional: Concurrent Processing Settings
+MAX_WORKERS=4
+BATCH_SIZE=50

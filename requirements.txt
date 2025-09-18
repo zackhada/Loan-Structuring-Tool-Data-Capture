@@ -1,0 +1,31 @@
+# Core Data Processing
+pandas==2.1.4
+openpyxl==3.1.2
+numpy==1.24.3
+
+# Azure Cloud Services
+azure-storage-blob==12.19.0
+
+# SharePoint Online Integration
+office365-rest-python-client==2.5.1
+
+# Windows COM Automation (for advanced Excel processing)
+pywin32==306
+
+# Environment Management
+python-dotenv==1.0.0
+
+# Concurrent Processing
+concurrent-futures==3.1.1
+
+# Logging and Monitoring
+colorlog==6.7.0
+
+# Development and Testing (optional)
+pytest==7.4.0
+pytest-cov==4.1.0
+flake8==6.0.0
+black==23.12.0
+
+# Optional: Progress bars for long operations
+tqdm==4.66.1
